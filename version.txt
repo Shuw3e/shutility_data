@@ -1,2 +1,2 @@
-1.1
-https://github.com/Shuw3e/wings_data/releases
+1.0
+shutility.pl
